@@ -1,0 +1,91 @@
+@import url("https://fonts.googleapis.com/css?family=Lora:400,700|Roboto:300,400,700");
+
+/* --- BASES --- */
+body {
+  font-family: 'Georgia', serif;
+  font-size: 18px;
+  margin: 0;
+  background-color: #f9f9f9;
+}
+
+h1, h2, h3 {
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* --- BANNIÈRE --- */
+.banner {
+  /* On utilise ton image montage.png */
+  background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../images/montage.png');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 150px 0px;
+}
+
+.banner h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.banner h2 {
+  font-size: 24px;
+  font-weight: 300;
+  opacity: 0.8;
+  margin-bottom: 40px;
+}
+
+/* --- BOUTON --- */
+.btn-blue {
+  background-color: #007bff;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-family: 'Roboto', sans-serif;
+  transition: background-color 0.3s;
+}
+
+.btn-blue:hover {
+  background-color: #0056b3;
+}
+
+/* --- CARTES --- */
+.cards {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+  width: 30%;
+  /* Le "transform" a été supprimé ici pour enlever le flottement */
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card h3 {
+  padding: 15px;
+  margin: 0;
+  font-size: 20px;
+  color: #333;
+}
